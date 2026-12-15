@@ -1,38 +1,74 @@
+# Olá! Sou João Chipuila
 
-<h1 align="center">Hi 👋, I'm João Chipuila</h1>
-<h3 align="center">Java Developer | Web Development</h3>
-
----
-
-### 👨‍💻 About Me
-
-- 💻 Focused on Java and Web Development
-- 🌱 Continuously learning and building practical projects
-- 🛠️ Interested in software development and problem solving
-- 📍 Luanda, Angola
-
+### Desenvolvedor Java Júnior | Desenvolvimento Web
 
 ---
 
-### 🛠️ Technologies & Tools
+### Sobre mim
+
+- Focado em Java e Desenvolvimento Web.
+- Em constante aprendizagem e evolução na programação.
+- Desenvolvo projectos práticos para fortalecer as minhas competências.
+- Interessado em Inteligência Artificial e desenvolvimento de software.
+- A explorar conceitos de Engenharia de Software e boas práticas de programação.
+- Localização: Luanda, Angola.
+
+---
+
+### Tecnologias e ferramentas
 
 <p align="left">
   <img src="https://skillicons.dev/icons?i=java,html,css,js,mysql,git,github,eclipse,vscode" />
 </p>
 
+---
+
+### Projectos em destaque
+
+#### Agenda de Contactos
+
+Aplicação web de gestão de contactos pessoais, desenvolvida com Java, JSP, Servlets, JDBC e MySQL.
+
+**Principais funcionalidades:**
+- Registo e autenticação de utilizadores.
+- Gestão de contactos (CRUD).
+- Perfis de administrador e utilizador normal.
+- Sistema de notificações.
+- Geração de relatórios em PDF.
+
+<a href="https://github.com/jchipuila/agenda-contactos-java">
+  <img src="https://img.shields.io/badge/Ver%20repositório-181717?style=for-the-badge&logo=github&logoColor=white" />
+</a>
+
+#### Materiais de Estudo
+
+Plataforma web dedicada à partilha e consulta de materiais educativos, com o objectivo de facilitar o acesso a recursos de apoio à aprendizagem.
+
+<a href="https://github.com/jchipuila/materiais-estudo">
+  <img src="https://img.shields.io/badge/Ver%20repositório-181717?style=for-the-badge&logo=github&logoColor=white" />
+</a>
 
 ---
 
-### 🚀 Featured Projects
+### Estatísticas do GitHub
 
-📒 **Agenda de Contactos**
-> Web application for contact management developed with Java, JSP, Servlets and MySQL.
+<p align="center">
+  <img src="https://github-readme-stats.vercel.app/api?username=jchipuila&show_icons=true&theme=tokyonight&hide_border=true" height="165" />
+  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=jchipuila&layout=compact&theme=tokyonight&hide_border=true" height="165" />
+</p>
 
-🔗 [View Repository](https://github.com/jchipuila/agenda-contactos-java)
+---
 
-🌐 **Android Mascot Website**
-> Website developed using HTML and CSS.
+### Contacto
 
-🔗 [View Repository](https://github.com/jchipuila/site-mascote-do-android)
+<p align="left">
+  <a href="https://github.com/jchipuila">
+    <img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" />
+  </a>
+</p>
 
+---
 
+<p align="center">
+  <strong>Aprender, desenvolver e evoluir continuamente.</strong>
+</p>

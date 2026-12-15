@@ -49,9 +49,6 @@ Plataforma web dedicada à partilha e consulta de materiais educativos, com o ob
 <a href="https://materiais-de-estudo-ugs.netlify.app/">
   <img src="https://img.shields.io/badge/Aceder%20à%20plataforma-0A66C2?style=for-the-badge&logo=netlify&logoColor=white" />
 </a>
-
-**Código-fonte:**
-
 <a href="https://github.com/jchipuila/materiais-estudo">
   <img src="https://img.shields.io/badge/Ver%20repositório-181717?style=for-the-badge&logo=github&logoColor=white" />
 </a>

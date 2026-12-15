@@ -19,3 +19,13 @@
 <p align="left">
   <img src="https://skillicons.dev/icons?i=java,html,css,js,mysql,git,github,eclipse,vscode" />
 </p>
+
+
+---
+
+### 🛠️ Technologies & Tools
+
+<p align="left">
+  <img src="https://skillicons.dev/icons?i=java,html,css,js,mysql,git,github,eclipse,vscode" />
+</p>
+

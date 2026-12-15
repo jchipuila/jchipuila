@@ -23,9 +23,16 @@
 
 ---
 
-### 🛠️ Technologies & Tools
+### 🚀 Featured Projects
 
-<p align="left">
-  <img src="https://skillicons.dev/icons?i=java,html,css,js,mysql,git,github,eclipse,vscode" />
-</p>
+📒 **Agenda de Contactos**
+> Web application for contact management developed with Java, JSP, Servlets and MySQL.
+
+🔗 [View Repository](https://github.com/jchipuila/agenda-contactos-java)
+
+🌐 **Android Mascot Website**
+> Website developed using HTML and CSS.
+
+🔗 [View Repository](https://github.com/jchipuila/site-mascote-do-android)
+
 

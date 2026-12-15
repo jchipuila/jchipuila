@@ -11,3 +11,11 @@
 - 🛠️ Interested in software development and problem solving
 - 📍 Luanda, Angola
 
+
+---
+
+### 🛠️ Technologies & Tools
+
+<p align="left">
+  <img src="https://skillicons.dev/icons?i=java,html,css,js,mysql,git,github,eclipse,vscode" />
+</p>

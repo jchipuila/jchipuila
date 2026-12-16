@@ -65,12 +65,16 @@ Plataforma web dedicada à partilha e consulta de materiais educativos, com o ob
 ### Contacto
 
 <p align="left">
+  <a href="mailto:joao.chipuila@outlook.com">
+    <img src="https://img.shields.io/badge/Email-0078D4?style=for-the-badge&logo=microsoftoutlook&logoColor=white" />
+  </a>
+  <a href="https://www.linkedin.com/in/jo%C3%A3o-chipuila/">
+    <img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" />
+  </a>
   <a href="https://github.com/jchipuila">
     <img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" />
   </a>
 </p>
-
----
 
 <p align="center">
   <strong>Aprender, desenvolver e evoluir continuamente.</strong>
